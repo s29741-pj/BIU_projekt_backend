@@ -1,0 +1,4 @@
+node_modules/
+learnnow.db
+.env
+*.log
